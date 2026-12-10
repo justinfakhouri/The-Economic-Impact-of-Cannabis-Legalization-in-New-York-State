@@ -1,0 +1,2 @@
+# The-Economic-Impact-of-Cannabis-Legalization-in-New-York-State
+An independent research project examining the economic impact of cannabis legalization in New York State. Using government data and academic studies, this research explores tax revenue, employment opportunities, market growth, legislation, social equity, and regulatory challenges while evaluating economic benefits and limitations of legalization.
